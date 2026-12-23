@@ -1,5 +1,5 @@
 
-# ShopSmart – Auto-Scaling E-Commerce Web Infrastructure on AWS
+# ShopSmart – Auto-Scaling Web Infrastructure on AWS
 
 ## Project Overview
 
