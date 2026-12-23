@@ -1,0 +1,24 @@
+# AWS credentials
+.aws/
+credentials
+.env
+.env.*
+
+# Private keys
+*.pem
+*.ppk
+*.key
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE configuration
+.vscode/
+.idea/

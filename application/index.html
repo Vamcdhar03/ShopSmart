@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSmart - Shop Better, Live Better</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 22px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0f172a, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 14px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .products {
+            padding: 50px 6%;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px #00000010;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+
+        .emoji {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        .price {
+            color: #2563eb;
+            font-weight: bold;
+            font-size: 22px;
+            margin-top: 15px;
+        }
+
+        .infrastructure {
+            background: #e2e8f0;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .status {
+            color: #15803d;
+            font-weight: bold;
+            margin: 15px;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ShopSmart</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Shop Better. Live Better.</h1>
+    <p>Discover amazing products at unbeatable prices.</p>
+    <a href="#products" class="btn">Explore Products</a>
+</section>
+
+<section class="products" id="products">
+    <h2>Featured Products</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="emoji">💻</div>
+            <h3>Premium Laptop</h3>
+            <p>Power meets performance.</p>
+            <div class="price">₹59,999</div>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎧</div>
+            <h3>Wireless Headphones</h3>
+            <p>Experience premium sound.</p>
+            <div class="price">₹2,999</div>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📱</div>
+            <h3>Smartphone</h3>
+            <p>Stay connected everywhere.</p>
+            <div class="price">₹24,999</div>
+        </div>
+
+        <div class="card">
+            <div class="emoji">⌚</div>
+            <h3>Smart Watch</h3>
+            <p>Upgrade your lifestyle.</p>
+            <div class="price">₹4,999</div>
+        </div>
+
+    </div>
+</section>
+
+<section class="infrastructure" id="about">
+    <h2>Powered by AWS Cloud</h2>
+    <p class="status">● ShopSmart Web Server Online</p>
+    <p>Amazon EC2 | Ubuntu | Nginx | Amazon EBS</p>
+</section>
+
+<footer>
+    <p>© 2026 ShopSmart. All Rights Reserved.</p>
+    <p>AWS Cloud Infrastructure Project</p>
+</footer>
+
+</body>
+</html>
+
